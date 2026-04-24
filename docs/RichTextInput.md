@@ -122,8 +122,7 @@ export const MyEditorOptions = {
 
 The `<RichTextInput>` component has a `toolbar` prop that accepts a `ReactNode`. But default, it uses the `<RichTextInputToolbar>` component.
 
-You can leverage the `tollbar` prop to change the buttons size:
-
+You can leverage the `toolbar` prop to change the size of the buttons:
 ```jsx
 import { Edit, SimpleForm, TextInput } from 'react-admin';
 import { RichTextInput, RichTextInputToolbar } from 'ra-input-rich-text';
